@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "inverter",
+        "description": "Tấm pin năng lượng mặt trời công suất cao, hiệu suất 21%, phù hợp cho các hệ thống nhà ở và thương mại",
+        "power": "400W",
+        "price": "5.500.000 VNĐ",
+        "image": "product_1777109712_Screenshot 2025-09-24 153923.png",
+        "created_at": "2024-01-15 10:30:00"
+    },
+    {
+        "name": "PIN IRM",
+        "description": "bla bla",
+        "power": "700W",
+        "price": "2.000.000 VND",
+        "image": "product_1777134575_7963.jpg",
+        "id": 2,
+        "created_at": "2026-04-25 16:29:35"
+    },
+    {
+        "name": "PIN",
+        "description": "test",
+        "power": "550W",
+        "price": "2.000.000 VNĐ",
+        "image": "product_1777145037_1807.jpg",
+        "id": 3,
+        "created_at": "2026-04-25 19:23:58"
+    },
+    {
+        "name": "PIN",
+        "description": "test",
+        "power": "550W",
+        "price": "2.000.000 VNĐ",
+        "image": "product_1777145038_7516.jpg",
+        "id": 4,
+        "created_at": "2026-04-25 19:23:58"
+    }
+]
