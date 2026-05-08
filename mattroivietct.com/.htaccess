@@ -1,0 +1,14 @@
+Options -Indexes
+RewriteEngine On
+
+# Nếu file hoặc thư mục thực sự tồn tại, phục vụ trực tiếp
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Clean URLs cho các trang chính
+RewriteRule ^san-pham/?$         products.php   [L,QSA]
+RewriteRule ^giai-phap/?$        giai-phap.php  [L,QSA]
+RewriteRule ^du-an/?$            projects.php   [L,QSA]
+RewriteRule ^tin-tuc/?$          posts.php      [L,QSA]
+RewriteRule ^lien-he/?$          contact.php    [L,QSA]
